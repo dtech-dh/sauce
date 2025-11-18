@@ -1,0 +1,6 @@
+pandas
+psycopg2-binary
+pyodbc
+python-dotenv
+APScheduler
+sqlalchemy
